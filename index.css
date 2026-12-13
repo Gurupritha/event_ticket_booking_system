@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-plum: #2b1d47;
+  --color-marigold: #f4a71d;
+  --color-mist: #eeecf5;
+  --font-sans: "Figtree", system-ui, sans-serif;
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+}
+
+body { @apply bg-mist font-sans text-plum; }
